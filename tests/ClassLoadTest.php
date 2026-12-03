@@ -4,10 +4,8 @@ declare(strict_types=1);
 
 namespace kim\present\factory\skin\tests;
 
-use PHPUnit\Framework\TestCase;
+use kim\present\utils\pmmptest\ClassLoadTestCase;
 
-final class ClassLoadTest extends TestCase{
-    public function testClassLoads() : void{
-        self::assertTrue(class_exists(\kim\present\factory\skin\SkinFactory::class));
-    }
+/** Autoloads every class of the project, see {@see ClassLoadTestCase} */
+final class ClassLoadTest extends ClassLoadTestCase{
 }
